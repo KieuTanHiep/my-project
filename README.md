@@ -1,1 +1,1 @@
-# my-project
+# survive-together
